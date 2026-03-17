@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: reverent-vaishali-49552edac5-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: reverent-vaishali-49552edac5
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
